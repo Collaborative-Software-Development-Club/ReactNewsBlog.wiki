@@ -11,3 +11,5 @@ User {
     name: string
 }
 ```
+
+(I don't really know how to document data schema, so if anyone knows a better way, please change it)
