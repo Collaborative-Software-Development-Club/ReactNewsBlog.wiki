@@ -1,4 +1,4 @@
-Welcome to the ReactNewsBlog wiki!
+#Welcome to the ReactNewsBlog wiki!
 
 test# ReactNewsBlog test 2 Here's a list of React components... https://react.dev/reference/react-dom/components/common#
 
