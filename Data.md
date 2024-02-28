@@ -1,4 +1,4 @@
-Post schema:
+# Post schema:
 ```
 Post {
     title: string
@@ -6,7 +6,9 @@ Post {
     author: string (name for now, maybe we will use an ID later)
     date: string (ISO format)
 }
-
+```
+# User schema
+```
 User {
     name: string
 }
