@@ -1,5 +1,13 @@
 # Welcome to the ReactNewsBlog wiki!
 
+## Organization
+* documentation
+** GitHub Wiki
+* planning
+** tasks on Github Issues and Github Projects
+** planning page on the Wiki
+* Communication: Discord
+
 ## Useful references:
 * Here's a list of React components... https://react.dev/reference/react-dom/components/common#
 
