@@ -4,6 +4,7 @@
 * Memgumi started work on the like counter
 * Lorenzo started trying to incorporate the shadcn ui library
 * we brainstormed what features are on the roadmap or other possible features and added them to Issues and to Projects
+* create a new branch and submit a pull request instead of committing directly
 
 # 2024-02-07
 
