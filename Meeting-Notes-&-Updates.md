@@ -4,10 +4,10 @@
 * I added a prettier file to the project, so you can install the prettier extension and we can all have the same code formatting when we finish writing code
 * Added more hooks to get the data for different pages
 * Next steps:
-** Add comments to the post page
-** change the feed to show just a summary of the posts
-** create a my posts page for the logged user's posts
-** add a place to comment in the post page
+  * Add comments to the post page
+  * change the feed to show just a summary of the posts
+  * create a my posts page for the logged user's posts
+  * add a place to comment in the post page
 
 # 2024-02-28
 * we started using the wiki section for documentation
