@@ -1,4 +1,5 @@
-# Post schema:
+# Data schema:
+## Post
 ```
 {
     title: string
@@ -9,13 +10,13 @@
     likes: number
 }
 ```
-# User schema
+## User
 ```
 {
     name: string
 }
 ```
-# Comment schema
+## Comment
 ```
 {
     "post": "c6d5e4f3",
